@@ -1,0 +1,14 @@
+.rightsidebar hr{
+    width:170px;
+    border: none;
+    background-color: rgb(188, 187, 187);
+    height: 0.3px;
+    /* margin-right: 130px; */
+    /* margin-left: 40px; */
+
+}
+
+.options{
+    margin-left: 40px;
+    font-weight: medium;
+}

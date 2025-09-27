@@ -1,0 +1,139 @@
+*{
+    font-family: sans-serif;
+    background-color: black;
+    color: white;
+}
+
+.nav{
+    width: 98vw;
+    height: 90px;
+    /* border: 1px solid white; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.lines{
+    width: 25px;
+    line-height: 0px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo{
+    background-image: url("https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Wikipedia-logo-v2.svg/2244px-Wikipedia-logo-v2.svg.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 50px;
+    width: 60px;
+}
+
+/* .txt{
+    background-image: url("https://en.wikipedia.org/static/images/mobile/copyright/wikipedia-wordmark-en.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 80px;
+    width: 100px;
+    align-items: center;
+    color: white;
+   
+
+} */
+
+.img{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap:5px;
+}
+
+/* .img txt{
+    font-size: medium;
+} */
+
+
+
+.stext{
+    height: 15px;
+    width: fit-content;
+    border: 0.5px solid grey;
+    padding: 7px;
+    font-size: medium;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    background-color: rgb(29, 29, 29);
+   
+}
+
+.left{
+    width: 50%;
+     height: 100%;
+     display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.search input{
+    height: 12px;
+    width: 300px;
+    border: none;
+    padding: 7px;
+}
+
+.searchbar{
+    border: 0.5px solid grey;
+   display: flex;
+   align-items: center;
+}
+
+.search{
+    display: flex;
+    text-align: center;
+}
+
+.txt h1,h2,h4{
+    font-family: serif;
+    font-weight: lighter;
+    
+}
+
+.txt{
+    line-height: 4px;
+}
+
+.left:hover{
+    cursor: pointer;
+}
+
+
+.right{
+    width: 20%;
+     height: 100%;
+     display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.right span{
+    color: rgb(160, 160, 251);
+}
+
+.right span:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.right span h2{
+     color: rgb(160, 160, 251);
+     margin-top: 7px;
+}
+
+.searchbar:hover{
+   border: 1px solid gray;
+}
+
+.stext:hover{
+     border: 1px solid gray;
+}
